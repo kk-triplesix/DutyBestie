@@ -1,0 +1,29 @@
+{
+  "Author": "kk-triplesix",
+  "Name": "DutyBestie",
+  "InternalName": "DutyBestie",
+  "Description": "Quick mechanic briefings before every duty.\n\n- Auto-detects duty queue pop and shows a concise mechanic summary\n- Covers dungeons, trials, raids, and alliance raids\n- Role-specific tips (tank, healer, DPS)\n- Boss phase breakdowns with key mechanics highlighted\n- Difficulty ratings and common wipe causes\n- Searchable duty database with filters\n- Customizable overlay position and style\n- Multi-language (EN/DE/FR/JP)\n\nCommands:\n/duty - Toggle main window\n/duty search <name> - Search duty\n/duty briefing - Show briefing for current duty",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 14,
+  "TestingDalamudApiLevel": 14,
+  "Tags": [
+    "duty",
+    "dungeon",
+    "trial",
+    "raid",
+    "mechanics",
+    "briefing",
+    "guide",
+    "helper"
+  ],
+  "CategoryTags": [
+    "other"
+  ],
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "IsTestingExclusive": false,
+  "Punchline": "Never go into a duty blind — get a quick mechanic briefing before every boss.",
+  "AcceptsFeedback": true
+}
